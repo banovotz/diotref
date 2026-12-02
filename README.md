@@ -2,9 +2,19 @@
 
 Moderni Jekyll site za Diotref — književno prevođenje i pagenorma.
 
+## U izradi
+
+Na `/` je trenutno prikazana stranica **„U izradi“** (`_layouts/construction.html`), a `robots.txt` blokira indeksiranje cijelog sajta. Izvorna početna stranica sačuvana je u `_drafts/index.html`.
+
+Za povratak sadržaja:
+
+1. Zamijenite sadržaj `index.html` sadržajem iz `_drafts/index.html`.
+2. Vratite `robots.txt` na `Allow: /` i po želji ponovno dodajte `Sitemap`.
+3. Objavite promjene.
+
 ## Stranice
 
-- `/` — početna: dvije usluge, pristup i kontakt
+- `/` — trenutno „U izradi“; izvorna početna čuva se u `_drafts/index.html`
 - `/pagenorma/` — SaaS usluga: upravljanje književnim prijevodima i QA
 - `/knjizevno-prevodenje/` — književno prevođenje s engleskog na hrvatski
 - `/kontakt/` — kontakt i obrazac koji otvara e-mail aplikaciju
