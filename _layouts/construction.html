@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: "Diotref — u izradi" }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#008080">
+
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+
+  <link rel="preload" href="{{ '/assets/fonts/lora.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/lora-ext.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/inter.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body class="construction-page">
+  <main class="construction" id="main">
+    <span class="construction-glow construction-glow--a" aria-hidden="true"></span>
+    <span class="construction-glow construction-glow--b" aria-hidden="true"></span>
+
+    <div class="construction-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Diotref — početna">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="13" fill="#008080"/>
+            <path d="M12 15.5c4.8-2.1 8.8-1.3 11.4 1.1v16.9c-2.6-2.4-6.6-3.2-11.4-1.1V15.5Z" fill="#FCFBF9"/>
+            <path d="M36 15.5c-4.8-2.1-8.8-1.3-11.4 1.1v16.9c2.6-2.4 6.6-3.2 11.4-1.1V15.5Z" fill="#FFFFFF" opacity=".82"/>
+            <path d="M24 16.6v16.9" stroke="#006666" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">diotref<span class="brand-dot">.</span></span>
+      </a>
+
+      <p class="eyebrow"><span class="eyebrow-line"></span>Književno prevođenje i pagenorma</p>
+
+      <h1>Stranica je<br><span class="text-accent">u izradi.</span></h1>
+
+      <p class="construction-lede">Uskoro predstavljamo pagenormu — softver za upravljanje književnim prijevodima i QA — i usluge književnog prevođenja s engleskog na hrvatski.</p>
+
+      <a class="btn btn--primary" href="mailto:{{ site.email }}">Javite se: {{ site.email }}</a>
+
+      <p class="construction-note">Hvala na strpljenju.</p>
+    </div>
+
+    <p class="construction-footer">&copy; {{ 'now' | date: '%Y' }} Diotref</p>
+  </main>
+</body>
+</html>
