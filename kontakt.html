@@ -1,0 +1,116 @@
+---
+layout: default
+title: "Kontakt | Diotref"
+description: "Kontaktirajte Diotref — upiti za književno prevođenje, ogledni prijevodi i pitanja o pagenormi."
+nav: contact
+body_class: page-contact
+---
+<section class="page-hero page-hero--compact page-hero--paper">
+  <span class="orb orb--light" aria-hidden="true"></span>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Putanja">
+      <a href="{{ '/' | relative_url }}">Diotref</a><span aria-hidden="true">/</span><span>Kontakt</span>
+    </nav>
+    <div class="contact-hero">
+      <p class="eyebrow"><span class="eyebrow-line"></span>Kontakt</p>
+      <h1>Stupimo u <em>kontakt.</em></h1>
+      <p class="hero-lede hero-lede--dark">Imate upit za književni prijevod, želite dogovoriti ogledni tekst ili imate pitanje o pagenormi? Pošaljite poruku.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container contact-grid">
+    <div class="contact-form-wrap" data-reveal>
+      <h2>Pošaljite poruku</h2>
+      <p class="contact-intro">Ispunite osnovne podatke, a poruka će se otvoriti u vašoj e-mail aplikaciji — spremna za slanje.</p>
+      <form class="contact-form" id="contact-form" data-email="{{ site.email }}" action="mailto:{{ site.email }}" method="post" enctype="text/plain">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Ime i prezime / Izdavač</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Vaše ime ili naziv izdavača">
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail adresa</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="ime@primjer.hr">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="topic">Vrsta upita</label>
+          <select id="topic" name="topic">
+            <option>Književno prevođenje</option>
+            <option>Ogledni prijevod</option>
+            <option>pagenorma</option>
+            <option>Suradnja</option>
+            <option>Nešto drugo</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Vaša poruka ili detalji projekta</label>
+          <textarea id="message" name="message" rows="7" required placeholder="Kratki opis projekta, jezik izvornika, opseg i rok — ili vaše pitanje."></textarea>
+        </div>
+        <button class="btn btn--primary btn--full" type="submit">Pošaljite poruku <span aria-hidden="true">→</span></button>
+        <p class="form-note" id="form-note" role="status">Obrazac otvara vašu e-mail aplikaciju s pripremljenom porukom. Ništa se ne šalje automatski.</p>
+      </form>
+    </div>
+
+    <aside class="contact-aside" data-reveal style="--delay: .1s">
+      <div class="contact-card">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </span>
+        <h2>E-mail</h2>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <p>Za sve upite — prijevodi, pagenorma i suradnja.</p>
+      </div>
+
+      <div class="contact-card">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 4h4l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 3 5a1 1 0 0 1 1-1Z"/></svg>
+        </span>
+        <h2>Za brzi razgovor</h2>
+        <p>Povežite se na LinkedInu ili pogledajte najnovije radove na Instagramu.</p>
+        <div class="contact-links">
+          <a class="text-link" href="{{ site.linkedin_url }}" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="{{ site.instagram_url }}" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="contact-card contact-card--accent">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3v18M17 7.5c0-1.9-2.2-3-5-3s-5 1.1-5 3 1.8 2.7 5 3.2 5 1.3 5 3.3-2.2 3-5 3-5-1.1-5-3"/></svg>
+        </span>
+        <h2>pagenorma</h2>
+        <p>Za pitanja o softveru, planovima i pristupu najbrže je pogledati pagenorma.eu.</p>
+        <a class="btn btn--outline btn--small" href="{{ site.pagenorma_url }}" target="_blank" rel="noopener">Otvori pagenorma.eu <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="container">
+    <div class="contact-faq" data-reveal>
+      <p class="eyebrow">Prije nego pišete</p>
+      <h2>Možda je odgovor već <em>ovdje.</em></h2>
+      <div class="contact-faq-grid">
+        <div>
+          <h3>Kako započeti prijevod?</h3>
+          <p>Pošaljite kratak opis projekta, jezik izvornika, opseg i rok. Dogovorit ćemo ogledni prijevod i procijeniti ton, opseg i raspored.</p>
+        </div>
+        <div>
+          <h3>Treba li mi račun za pagenormu?</h3>
+          <p>Ne za projekte. Praćenje, tempo, zarada i sigurnosne kopije rade bez prijave. Račun je potreban za AI analizu, glosar i tezaurus.</p>
+        </div>
+        <div>
+          <h3>Gdje se čuvaju rukopisi?</h3>
+          <p>pagenorma je lokalna i privatna: projekti ostaju u vašem pregledniku. Samo stranice koje odaberete za analizu šalju se AI pružatelju.</p>
+        </div>
+        <div>
+          <h3>Radite li s nakladnicima?</h3>
+          <p>Da. Suradnja s hrvatskim nakladnicima dio je redovnog rada — od oglednog prijevoda do predaje i podrške tijekom lekture.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

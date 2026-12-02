@@ -1,0 +1,28 @@
+title: Diotref
+tagline: Književno prevođenje i alati za prevoditelje
+description: >-
+  Diotref spaja književno prevođenje s engleskog na hrvatski i pagenormu,
+  softver za upravljanje književnim prijevodima i QA.
+url: "https://diotref.hr"
+baseurl: ""
+lang: hr
+
+email: info@diotref.hr
+pagenorma_url: https://pagenorma.eu
+pagenorma_app_url: https://pagenorma.eu/app
+linkedin_url: https://www.linkedin.com/in/davorbanovic/
+instagram_url: https://www.instagram.com/banovotz
+
+author:
+  name: Davor Banović
+  role: Književni prevoditelj, pisac i osnivač pagenorme
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .github
+  - vendor

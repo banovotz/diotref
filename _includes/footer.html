@@ -1,0 +1,47 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="{{ '/' | relative_url }}" aria-label="Diotref — početna">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="48" height="48" rx="13" fill="#008080"/>
+              <path d="M12 15.5c4.8-2.1 8.8-1.3 11.4 1.1v16.9c-2.6-2.4-6.6-3.2-11.4-1.1V15.5Z" fill="#FCFBF9"/>
+              <path d="M36 15.5c-4.8-2.1-8.8-1.3-11.4 1.1v16.9c2.6-2.4 6.6-3.2 11.4-1.1V15.5Z" fill="#FFFFFF" opacity=".82"/>
+              <path d="M24 16.6v16.9" stroke="#006666" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">diotref<span class="brand-dot">.</span></span>
+        </a>
+        <p class="footer-lede">Književno prevođenje i softver za prevoditelje. Riječi koje putuju — alati koji ih prate.</p>
+        <p class="footer-tagline">Povezujemo svjetove u Republici slova.</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Usluge</h2>
+        <a href="{{ '/pagenorma/' | relative_url }}">pagenorma</a>
+        <a href="{{ '/knjizevno-prevodenje/' | relative_url }}">Književno prevođenje</a>
+        <a href="{{ '/kontakt/' | relative_url }}">Suradnja i upiti</a>
+      </div>
+
+      <div class="footer-col">
+        <h2>Diotref</h2>
+        <a href="{{ '/' | relative_url }}#o-nama">O nama</a>
+        <a href="{{ site.pagenorma_url }}" target="_blank" rel="noopener">pagenorma.eu</a>
+        <a href="{{ site.linkedin_url }}" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+
+      <div class="footer-col">
+        <h2>Kontakt</h2>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <a href="{{ site.instagram_url }}" target="_blank" rel="noopener">Instagram</a>
+        <span class="footer-muted">Hrvatska</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; {{ 'now' | date: '%Y' }} Diotref. Sva prava pridržana.</p>
+      <p class="footer-muted">Dizajnirano za ljude koji žive od riječi.</p>
+    </div>
+  </div>
+</footer>

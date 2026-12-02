@@ -1,0 +1,26 @@
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Diotref — početna">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="48" height="48" rx="13" fill="#008080"/>
+          <path d="M12 15.5c4.8-2.1 8.8-1.3 11.4 1.1v16.9c-2.6-2.4-6.6-3.2-11.4-1.1V15.5Z" fill="#FCFBF9"/>
+          <path d="M36 15.5c-4.8-2.1-8.8-1.3-11.4 1.1v16.9c2.6-2.4 6.6-3.2 11.4-1.1V15.5Z" fill="#FFFFFF" opacity=".82"/>
+          <path d="M24 16.6v16.9" stroke="#006666" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-name">diotref<span class="brand-dot">.</span></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Otvori navigaciju">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Glavna navigacija">
+      <a href="{{ '/' | relative_url }}"{% if page.nav == 'home' %} aria-current="page"{% endif %}>Početna</a>
+      <a href="{{ '/pagenorma/' | relative_url }}"{% if page.nav == 'pagenorma' %} aria-current="page"{% endif %}>pagenorma</a>
+      <a href="{{ '/knjizevno-prevodenje/' | relative_url }}"{% if page.nav == 'translation' %} aria-current="page"{% endif %}>Književno prevođenje</a>
+      <a class="btn btn--nav" href="{{ '/kontakt/' | relative_url }}"{% if page.nav == 'contact' %} aria-current="page"{% endif %}>Kontakt</a>
+    </nav>
+  </div>
+</header>
