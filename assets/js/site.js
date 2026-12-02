@@ -60,7 +60,7 @@
   if (form) {
     form.addEventListener("submit", function (event) {
       event.preventDefault();
-      var email = form.getAttribute("data-email") || "info@diotref.hr";
+      var email = form.getAttribute("data-email") || "davor@pagenorma.eu";
       var name = form.elements.name.value.trim();
       var sender = form.elements.email.value.trim();
       var topic = form.elements.topic.value;

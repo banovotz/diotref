@@ -40,7 +40,7 @@ Custom domena `diotref.hr` definirana je u `CNAME`.
 
 ## Prilagodba
 
-- **Kontakt e-mail:** promijenite `email` u `_config.yml` (trenutno `info@diotref.hr`) i po potrebi u `_includes/footer.html`.
+- **Kontakt e-mail:** promijenite `email` u `_config.yml` (trenutno `davor@pagenorma.eu`).
 - **Vanjske poveznice:** `pagenorma_url`, `pagenorma_app_url`, `linkedin_url` i `instagram_url` u `_config.yml`.
 - **Boje i tipografija:** CSS varijable na početku `assets/css/style.css` (`--teal`, `--paper`, `--ink` itd.).
 - **Slike:** `assets/images/` — screenshotovi pagenorme i naslovnice knjiga.
