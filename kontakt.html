@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Kontakt | Diotref"
-description: "Kontaktirajte Diotref — upiti za književno prevođenje, ogledni prijevodi i pitanja o pagenormi."
+description: "Kontaktirajte Diotref - upiti za književno prevođenje, ogledni prijevodi i pitanja o pagenormi."
 nav: contact
 body_class: page-contact
 ---
@@ -12,9 +12,9 @@ body_class: page-contact
       <a href="{{ '/' | relative_url }}">Diotref</a><span aria-hidden="true">/</span><span>Kontakt</span>
     </nav>
     <div class="contact-hero">
-      <p class="eyebrow"><span class="eyebrow-line"></span>Kontakt</p>
+      <p class="eyebrow"></span>Kontakt</p>
       <h1>Stupimo u <em>kontakt.</em></h1>
-      <p class="hero-lede hero-lede--dark">Imate upit za književni prijevod, želite dogovoriti ogledni tekst ili imate pitanje o pagenormi? Pošaljite poruku.</p>
+      <p class="hero-lede hero-lede--dark">Imate upit za književni prijevod, IT savjetovanje ili pitanje o pagenormi? Pošaljite poruku.</p>
     </div>
   </div>
 </section>
@@ -23,8 +23,9 @@ body_class: page-contact
   <div class="container contact-grid">
     <div class="contact-form-wrap" data-reveal>
       <h2>Pošaljite poruku</h2>
-      <p class="contact-intro">Ispunite osnovne podatke, a poruka će se otvoriti u vašoj e-mail aplikaciji — spremna za slanje.</p>
-      <form class="contact-form" id="contact-form" data-email="{{ site.email }}" action="mailto:{{ site.email }}" method="post" enctype="text/plain">
+      <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="76e7cde4-8877-46b8-85ac-16645f2b5310">
+        <input type="hidden" name="subject" value="Novi upit s diotref.hr">
         <div class="form-row">
           <div class="form-group">
             <label for="name">Ime i prezime / Izdavač</label>
@@ -41,28 +42,20 @@ body_class: page-contact
             <option>Književno prevođenje</option>
             <option>Ogledni prijevod</option>
             <option>pagenorma</option>
+            <option>IT savjetovanje</option>
             <option>Suradnja</option>
             <option>Nešto drugo</option>
           </select>
         </div>
         <div class="form-group">
           <label for="message">Vaša poruka ili detalji projekta</label>
-          <textarea id="message" name="message" rows="7" required placeholder="Kratki opis projekta, jezik izvornika, opseg i rok — ili vaše pitanje."></textarea>
+          <textarea id="message" name="message" rows="7" required placeholder="Kratki opis projekta, jezik izvornika, opseg i rok - ili vaše pitanje."></textarea>
         </div>
         <button class="btn btn--primary btn--full" type="submit">Pošaljite poruku <span aria-hidden="true">→</span></button>
-        <p class="form-note" id="form-note" role="status">Obrazac otvara vašu e-mail aplikaciju s pripremljenom porukom. Ništa se ne šalje automatski.</p>
       </form>
     </div>
 
     <aside class="contact-aside" data-reveal style="--delay: .1s">
-      <div class="contact-card">
-        <span class="contact-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-        </span>
-        <h2>E-mail</h2>
-        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
-        <p>Za sve upite — prijevodi, pagenorma i suradnja.</p>
-      </div>
 
       <div class="contact-card">
         <span class="contact-icon" aria-hidden="true">
@@ -108,7 +101,7 @@ body_class: page-contact
         </div>
         <div>
           <h3>Radite li s nakladnicima?</h3>
-          <p>Da. Suradnja s hrvatskim nakladnicima dio je redovnog rada — od oglednog prijevoda do predaje i podrške tijekom lekture.</p>
+          <p>Da. Suradnja s hrvatskim nakladnicima dio je redovnog rada - od oglednog prijevoda do predaje i podrške tijekom lekture.</p>
         </div>
       </div>
     </div>

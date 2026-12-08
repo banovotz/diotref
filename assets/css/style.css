@@ -53,7 +53,7 @@
 }
 
 /* ============================================================
-   Diotref — site styles
+   Diotref - site styles
    Palette and type inspired by pagenorma.eu
    ============================================================ */
 
@@ -94,6 +94,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -201,25 +202,29 @@ ul {
   transform: translateY(-1px);
 }
 
-.btn--primary {
+.btn--primary,
+.btn--primary:visited {
   background: var(--teal);
   color: #fff;
   box-shadow: 0 10px 24px -14px rgba(0, 128, 128, 0.9);
 }
 
-.btn--primary:hover {
+.btn--primary:hover,
+.btn--primary:visited:hover {
   background: var(--teal-dark);
   color: #fff;
   box-shadow: var(--shadow-teal);
 }
 
-.btn--ghost {
+.btn--ghost,
+.btn--ghost:visited {
   border-color: rgba(255, 255, 255, 0.42);
   color: #fff;
   background: rgba(255, 255, 255, 0.04);
 }
 
-.btn--ghost:hover {
+.btn--ghost:hover,
+.btn--ghost:visited:hover {
   background: rgba(255, 255, 255, 0.12);
   border-color: rgba(255, 255, 255, 0.8);
   color: #fff;
@@ -510,7 +515,8 @@ ul {
   right: 0;
 }
 
-.site-nav .btn--nav {
+.site-nav .btn--nav,
+.site-nav .btn--nav:visited {
   min-height: 40px;
   padding: 0.55rem 1.05rem;
   background: var(--teal);
@@ -518,7 +524,8 @@ ul {
   border-radius: 7px;
 }
 
-.site-nav .btn--nav:hover {
+.site-nav .btn--nav:hover,
+.site-nav .btn--nav:visited:hover {
   background: var(--teal-dark);
   color: #fff;
 }
@@ -922,6 +929,14 @@ ul {
 
 .service-card--translation {
   background: linear-gradient(165deg, #f0f8f7 0%, #ffffff 52%);
+}
+
+.service-card--consulting {
+  background: linear-gradient(165deg, #f6fbfb 0%, #ffffff 60%);
+}
+
+.service-card--full {
+  grid-column: 1 / -1;
 }
 
 .service-card-body {

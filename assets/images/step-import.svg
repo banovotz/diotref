@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Uvoz izvornika i povezivanje dokumenta za prijevod">
+  <defs>
+    <style>
+      .bg{fill:#F4FAFA}.card{fill:#FFFFFF;stroke:#D7E7E6;stroke-width:1.5}.muted{fill:#6B7C7C}.ink{fill:#1F2D2D}.teal{fill:#008080}.teal-soft{fill:#E6F4F4;stroke:#9FCFCF;stroke-width:1.5}.line{stroke:#9FCFCF;stroke-width:1.5;fill:none}.dash{stroke:#9FCFCF;stroke-width:1.5;fill:none;stroke-dasharray:6 5}.label{font-family:Inter,Segoe UI,Arial,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}
+    </style>
+    <filter id="shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1F2D2D" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#008080"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" class="bg"/>
+  <circle cx="640" cy="70" r="120" fill="#008080" fill-opacity="0.05"/>
+  <circle cx="120" cy="380" r="100" fill="#008080" fill-opacity="0.05"/>
+
+  <!-- Source file -->
+  <g filter="url(#shadow)">
+    <rect x="90" y="110" width="170" height="220" rx="14" class="card"/>
+  </g>
+  <rect x="90" y="110" width="170" height="44" rx="14" fill="#F0F7F7"/>
+  <rect x="90" y="140" width="170" height="14" fill="#F0F7F7"/>
+  <text x="175" y="138" text-anchor="middle" class="label ink" font-size="15" font-weight="700">Izvornik</text>
+  <rect x="118" y="178" width="114" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="118" y="194" width="114" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="118" y="210" width="96" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="118" y="226" width="114" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="118" y="242" width="84" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="118" y="270" width="64" height="26" rx="13" fill="#E6F4F4"/>
+  <text x="150" y="287" text-anchor="middle" class="label teal" font-size="12" font-weight="700">ePub / PDF</text>
+
+  <!-- Translation doc -->
+  <g filter="url(#shadow)">
+    <rect x="90" y="300" width="170" height="0" rx="14" fill="none"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="540" y="110" width="170" height="220" rx="14" class="card"/>
+  </g>
+  <rect x="540" y="110" width="170" height="44" rx="14" fill="#F0F7F7"/>
+  <rect x="540" y="140" width="170" height="14" fill="#F0F7F7"/>
+  <text x="625" y="138" text-anchor="middle" class="label ink" font-size="15" font-weight="700">Prijevod</text>
+  <rect x="568" y="178" width="114" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="568" y="194" width="100" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="568" y="210" width="114" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="568" y="226" width="88" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="568" y="242" width="114" height="6" rx="3" fill="#D8E8E7"/>
+  <rect x="568" y="270" width="86" height="26" rx="13" fill="#E6F4F4"/>
+  <text x="611" y="287" text-anchor="middle" class="label teal" font-size="12" font-weight="700">Word / GDoc</text>
+
+  <!-- Center project card -->
+  <g filter="url(#shadow)">
+    <rect x="315" y="145" width="170" height="160" rx="18" fill="#FFFFFF" stroke="#008080" stroke-width="1.8"/>
+  </g>
+  <rect x="315" y="145" width="170" height="48" rx="18" fill="#008080"/>
+  <rect x="315" y="176" width="170" height="17" fill="#008080"/>
+  <circle cx="339" cy="169" r="4" fill="#FFFFFF" fill-opacity="0.5"/>
+  <circle cx="352" cy="169" r="4" fill="#FFFFFF" fill-opacity="0.5"/>
+  <circle cx="365" cy="169" r="4" fill="#FFFFFF" fill-opacity="0.5"/>
+  <text x="400" y="220" text-anchor="middle" class="label ink" font-size="16" font-weight="700">Projekt</text>
+  <text x="400" y="242" text-anchor="middle" class="label muted" font-size="12">pagenorma</text>
+  <rect x="345" y="260" width="110" height="8" rx="4" fill="#E6F4F4"/>
+  <rect x="345" y="260" width="44" height="8" rx="4" fill="#008080"/>
+  <text x="400" y="288" text-anchor="middle" class="label teal" font-size="11" font-weight="600">spremno za rad</text>
+
+  <!-- Arrows -->
+  <path d="M265 210 C 285 210, 290 210, 310 210" class="line" stroke="#008080" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M535 210 C 515 210, 510 210, 490 210" class="line" stroke="#008080" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Labels -->
+  <text x="287" y="196" text-anchor="middle" class="label muted" font-size="11">uvezi</text>
+  <text x="513" y="196" text-anchor="middle" class="label muted" font-size="11">poveži</text>
+
+  <!-- Bottom note -->
+  <text x="400" y="398" text-anchor="middle" class="label muted" font-size="13">Izvornik i prijevod na jednom mjestu</text>
+</svg>

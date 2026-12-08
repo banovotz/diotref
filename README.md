@@ -1,6 +1,6 @@
 # Diotref
 
-Moderni Jekyll site za Diotref — književno prevođenje i pagenorma.
+Moderni Jekyll site za Diotref - književno prevođenje i pagenorma.
 
 ## U izradi
 
@@ -14,11 +14,11 @@ Za povratak sadržaja:
 
 ## Stranice
 
-- `/` — trenutno „U izradi“; izvorna početna čuva se u `_drafts/index.html`
-- `/pagenorma/` — SaaS usluga: upravljanje književnim prijevodima i QA
-- `/knjizevno-prevodenje/` — književno prevođenje s engleskog na hrvatski
-- `/kontakt/` — kontakt i obrazac koji otvara e-mail aplikaciju
-- `/404.html` — stranica za pogreške
+- `/` - trenutno „U izradi“; izvorna početna čuva se u `_drafts/index.html`
+- `/pagenorma/` - SaaS usluga: upravljanje književnim prijevodima i QA
+- `/knjizevno-prevodenje/` - književno prevođenje s engleskog na hrvatski
+- `/kontakt/` - kontakt i obrazac koji otvara e-mail aplikaciju
+- `/404.html` - stranica za pogreške
 
 ## Lokalni razvoj
 
@@ -53,7 +53,7 @@ Custom domena `diotref.hr` definirana je u `CNAME`.
 - **Kontakt e-mail:** promijenite `email` u `_config.yml` (trenutno `davor@pagenorma.eu`).
 - **Vanjske poveznice:** `pagenorma_url`, `pagenorma_app_url`, `linkedin_url` i `instagram_url` u `_config.yml`.
 - **Boje i tipografija:** CSS varijable na početku `assets/css/style.css` (`--teal`, `--paper`, `--ink` itd.).
-- **Slike:** `assets/images/` — screenshotovi pagenorme i naslovnice knjiga.
+- **Slike:** `assets/images/` - screenshotovi pagenorme i naslovnice knjiga.
 
 ## Struktura
 

@@ -56,30 +56,4 @@
     revealItems.forEach(function (item) { observer.observe(item); });
   }
 
-  var form = doc.getElementById("contact-form");
-  if (form) {
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      var email = form.getAttribute("data-email") || "davor@pagenorma.eu";
-      var name = form.elements.name.value.trim();
-      var sender = form.elements.email.value.trim();
-      var topic = form.elements.topic.value;
-      var message = form.elements.message.value.trim();
-      var subject = topic + " — " + name;
-      var body = "Ime / izdavač: " + name + "\n" +
-        "E-mail: " + sender + "\n" +
-        "Vrsta upita: " + topic + "\n\n" +
-        message;
-      var note = doc.getElementById("form-note");
-
-      window.location.href = "mailto:" + email +
-        "?subject=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(body);
-
-      if (note) {
-        note.textContent = "Otvaramo vašu e-mail aplikaciju… Ako se ne otvori, pišite nam na " + email + ".";
-        note.classList.add("is-active");
-      }
-    });
-  }
 })();
